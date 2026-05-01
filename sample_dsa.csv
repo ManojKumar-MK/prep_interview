@@ -1,0 +1,2 @@
+title,description,difficulty,category,testCases,starterCode_js,starterCode_python
+"Fizz Buzz","Write a program that outputs the string representation of numbers from 1 to n. But for multiples of three it should output “Fizz” instead of the number...","Easy","Math","[{""input"":""3"",""expectedOutput"":""1\n2\nFizz""},{""input"":""5"",""expectedOutput"":""1\n2\nFizz\n4\nBuzz""}]","function fizzBuzz(n) { }","def fizzBuzz(n): pass"

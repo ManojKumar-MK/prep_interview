@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Reverse String",
+    "description": "Write a function that reverses a string. The input string is given as an array of characters `s`.\n\nExample 1:\nInput: s = [\"h\",\"e\",\"l\",\"l\",\"o\"]\nOutput: [\"o\",\"l\",\"l\",\"e\",\"h\"]",
+    "difficulty": "Easy",
+    "category": "Strings",
+    "testCases": [
+      {
+        "input": "hello",
+        "expectedOutput": "olleh"
+      },
+      {
+        "input": "Programming",
+        "expectedOutput": "gnimmargorP"
+      }
+    ],
+    "starterCode": {
+      "javascript": "// Read inputs\nconst fs = require('fs');\nconst input = fs.readFileSync('/dev/stdin', 'utf-8').trim();\n\nfunction reverseString(s) {\n  // Your code here\n}\n\n// console.log(reverseString(input));",
+      "python": "import sys\ninput_data = sys.stdin.read().strip()\n\ndef reverseString(s):\n    # Your code here\n    pass\n\n# print(reverseString(input_data))"
+    }
+  }
+]
